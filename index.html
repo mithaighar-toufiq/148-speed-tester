@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#148 Speed Tester — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="50" height="40" viewBox="0 0 50 40" aria-label="logo"><path d="M6 34a21 21 0 0 1 38 0" fill="none" stroke="#ffb703" stroke-width="4" stroke-linecap="round"/><line x1="25" y1="33" x2="36" y2="16" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><circle cx="25" cy="33" r="4" fill="#ffb703"/><circle cx="11" cy="24" r="2.4" fill="#a9bcc9"/><circle cx="25" cy="13" r="2.4" fill="#a9bcc9"/><circle cx="39" cy="24" r="2.4" fill="#a9bcc9"/></svg>
+<div><h1><span>#148</span> Speed Tester</h1><div class="sub">Intermediate &middot; typing &middot; reaction &middot; simulated download</div></div></header>
+<main>
+<div><section class="card"><h2>Typing speed test</h2>
+<p class="hint">Type the passage exactly. The timer starts on your first keystroke.</p>
+<div id="passage"></div>
+<textarea id="typed" placeholder="Start typing here..." autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+<div class="msg" id="typeMsg"></div>
+<label class="hint">Duration <select id="duration"><option value="30">30 seconds</option><option value="60" selected>60 seconds</option><option value="15">15 seconds (quick)</option></select></label>
+<button id="newPassage">New passage</button><button class="ghost" id="finishType">Finish now</button>
+<div class="stats"><div class="stat"><b id="wpm">0</b><span>WPM</span></div>
+<div class="stat"><b id="acc">100%</b><span>accuracy</span></div>
+<div class="stat"><b id="timeLeft">60s</b><span>time left</span></div></div></section>
+
+<section class="card"><h2>Reaction test</h2>
+<p class="hint">Click the box, wait for green, then click as fast as you can. Clicking early resets the round.</p>
+<div id="reactBox">Click to start<small>then wait for green…</small></div>
+<div class="stats"><div class="stat"><b id="reactLast">—</b><span>last (ms)</span></div>
+<div class="stat"><b id="reactBest">—</b><span>best (ms)</span></div>
+<div class="stat"><b id="reactAvg">—</b><span>average (ms)</span></div></div></section></div>
+
+<div><section class="card"><h2>Download speed — simulated</h2>
+<div class="simTag"><b>Simulated only:</b> this does <b>not</b> measure your real internet connection. A browser page here makes no network requests, so the number below is a random-walk animation for UI demonstration — never quote it as your bandwidth.</div>
+<div class="gaugeWrap"><div class="gaugeNum"><span id="mbps">0.0</span> <small>Mbps (simulated)</small></div>
+<div class="bar"><i id="dlBar"></i></div><div class="hint" id="dlStatus">Idle.</div></div>
+<button id="dlBtn">Run simulated test</button></section>
+
+<section class="card"><h2>History</h2>
+<canvas id="chart" width="560" height="220"></canvas>
+<div id="histWrap" style="margin-top:12px"></div>
+<button class="ghost" id="clearHist">Clear history</button></section></div>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
